@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+ footer{
+    flex-grow: 1;
+    background-color:  grey;
+    display: flex;
+}
+
+.central-wrapper{
+    flex-grow: 1;
+    background-color: rgba(20, 19, 24);;
+    display: flex;
+}
+
+.sidebar{
+    justify-content: center;
+    width: 60px;
+    flex-shrink: 0;
+    background-color:rgba(20, 19, 24);
+
+    [class^=img]{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    padding: 2px;  
+    width: 50px;
+    height: 50px;
+    border-radius:50%;
+    }
+
+    
+
+:first-child{
+    border-left: solid white 4px;
+    border-radius: 8px 8px 8px 8px;
+}
+
+    
+}
+main{
+    flex-grow: 1;
+    background-color: rgba(28, 29, 34);
+    border: solid 2px transparent;
+    border-radius: 28px  0 0 0;
+    border: top 32px transparent;
+
+
+
+
+    strong{
+        padding-top: 16px;;
+        padding:16px 16px;
+        color: white;
+    }
+
+    .toolbar{
+        display: flex;
+        gap: 10px;
+        text-align: center;
+        padding: 14px;
+    .bi-search{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        width: 4px;
+        height: 4px;
+        border: 4px solid transparent;
+        border-radius: 50%;
+        padding:10px;
+        background-color: rgba(55, 58, 67);
+        color: white;
+    }
+
+
+     .bi-person-plus-fill{
+        font-size: 1.1rem;
+        color: white;
+        border: solid transparent;
+        height: 16px;
+        width: 64px;
+        background-color: rgba(55, 58, 67);
+        border-radius: 20px;
+        padding: 0 60px;
+        padding-bottom: 5px;
+
+    }
+
+}
+    strong{
+        padding:10px;
+        font-size: 1.4rem;
+    }
+   .listachat{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    
+    border: 10px;
+
+    .user-row{
+        display: flex;
+        justify-self: center;
+        padding: 10px;
+    }
+
+    .contenitore{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .username{
+        color: #82828E;
+        font-size: 1.1rem;
+        text-align: center;
+
+    }
+
+    .messaggio{
+        color: #82828E;
+        font-size: 0.9rem;
+        text-align: center;
+
+    }
+    [class^=profile]{
+        
+        display: flex;
+        justify-content: center;
+        border-radius: 50%;
+        width:40px ;
+        height:40px ;
+        font-size: 0.8rem;
+        margin-right: 15px;
+
+
+    }
+
+   
+
+}
+
+
+
+
+menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
